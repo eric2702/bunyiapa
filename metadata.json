@@ -1,0 +1,6 @@
+{
+  "name": "BunyiApa",
+  "description": "Everyday Sound Mechanic — record strange motorbike, AC, fridge, or appliance noises for instant multimodal Gemini fault diagnosis, safety alerts, fair Indonesian repair estimates, and anti-scam checklists.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
